@@ -7,3 +7,5 @@ Kick start with this article on the Medium.com : https://towardsdatascience.com/
 
 Note: Most of the links I am sharing the PDFs would be shared and a google drive link would be shared as well.
 
+Drive Link : https://drive.google.com/drive/folders/1FY1ul75xFJk2IgKUSKqZlDatpLiuTbUJ?usp=sharing
+
